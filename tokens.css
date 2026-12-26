@@ -1,0 +1,20 @@
+:root{
+  --paper:#f6efdd;
+  --paper-soft:#efe3c8;
+  --ink:#191914;
+  --ink-soft:#4a463c;
+  --tidal:#0e4d4a;
+  --brick:#a83a26;
+  --mustard:#c4932b;
+  --hairline:1px solid #191914;
+  --rule-double:4px double #191914;
+  --font-display:"Playfair Display", Georgia, serif;
+  --font-body:"Source Serif 4", Georgia, serif;
+  --font-label:"Inter", Arial, sans-serif;
+  --space-1:8px;
+  --space-2:16px;
+  --space-3:24px;
+  --space-4:40px;
+  --radius:2px;
+  --max:1180px;
+}
